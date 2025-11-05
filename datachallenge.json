@@ -1,0 +1,7 @@
+{
+    "question": "Write a Python program to print the first 10 prime numbers.\n",
+    "input": "no need",
+    "expected": "[2, 3, 5, 7, 11, 13, 17, 19, 23, 29]",
+    "started": true,
+    "start_time": "2025-11-05T15:46:59.424335"
+}
